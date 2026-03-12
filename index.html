@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata Form - Fillable Only</title>
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+            background: #f0f8ff;
+            text-align: center;
+            /* center headings and sections */
+        }
+
+        section {
+            background: #fff;
+            padding: 20px;
+            border: 1px solid #ccc;
+            width: 400px;
+            margin: 20px auto;
+            /* center horizontally */
+            text-align: left;
+            /* keep text inside section left-aligned */
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        input,
+        select,
+        textarea {
+            margin-top: 5px;
+            width: 100%;
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #aaa;
+            box-sizing: border-box;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        details {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>My Biodata Form (Fillable Only)</h2>
+
+    <section>
+        <!-- Just fields for filling, no submit button -->
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your name">
+
+        <label>Age:</label>
+        <input type="number" placeholder="Enter your age">
+
+        <label>Gender:</label>
+        <select>
+            <option value="">Select</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+
+        <label>Address:</label>
+        <textarea rows="3" placeholder="Enter your address"></textarea>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email">
+
+        <label>Phone:</label>
+        <input type="text" placeholder="Enter your phone number">
+    </section>
+
+    <section>
+        <details>
+            <summary>Instructions</summary>
+            <p>This is a fillable biodata form. You can type your details in the fields above. No Submit button is
+                included — just for practice and input filling.</p>
+        </details>
+    </section>
+
+</body>
+
+</html>
